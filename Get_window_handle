@@ -1,0 +1,20 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Get_window_handle 
+{
+	public static void main(String[] args) 
+	{
+		WebDriver driver = new EdgeDriver();
+//		App Opening
+		driver.get("https://www.facebook.com/");
+//		Usage of getWindowHandle() 
+		String parentId = driver.getWindowHandle(); 
+		System.out.println(parentId); 
+		   
+//		close browser 
+		driver.close(); 
+	}
+}
