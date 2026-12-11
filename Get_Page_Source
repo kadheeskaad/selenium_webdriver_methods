@@ -1,0 +1,18 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Get_Page_Source 
+{
+	public static void main(String[] args) 
+	{
+		WebDriver driver = new EdgeDriver();
+//		App Opening
+		driver.get("https://www.facebook.com/");
+		
+//      Usage of getPagesource() 
+		String pagesource = driver.getPageSource(); 
+		System.out.println(pagesource); 
+	}
+}
