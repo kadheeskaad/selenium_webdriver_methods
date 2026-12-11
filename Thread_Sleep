@@ -1,0 +1,21 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Thread_Sleep 
+{
+	public static void main(String[] args) throws InterruptedException 
+	{
+		WebDriver driver = new EdgeDriver();
+		
+//		App Opening
+		driver.get("https://www.facebook.com/");
+
+//		Sleep 
+		Thread.sleep(2000);
+		
+//		Close the browser
+		driver.close();
+	}
+}
