@@ -1,0 +1,17 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Get_Title 
+{
+	public static void main(String[] args) 
+	{
+		WebDriver driver = new EdgeDriver();
+//		App Opening
+		driver.get("https://www.facebook.com/");
+//		App Title
+		String Title = driver.getTitle();
+		System.out.println("Title : " + Title);
+	}
+}
